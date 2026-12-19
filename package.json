@@ -1,0 +1,20 @@
+{
+  "name": "tenderflow-saas",
+  "version": "1.0.0",
+  "description": "CSE470 Automated Tender Management System SaaS (Sprint 1: Core POS & Document Engine)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "db:start": "powershell -ExecutionPolicy Bypass -File ./start-mysql.ps1",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "db:migrate": "npm --prefix server run db:migrate",
+    "db:seed": "npm --prefix server run db:seed",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "puppeteer": "^26.3.0"
+  }
+}

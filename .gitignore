@@ -1,0 +1,77 @@
+# =============================================================================
+# S-Tender SaaS — .gitignore
+# CSE470 Project (Sprints 1-3): Node.js/Express backend + React/Vite frontend + MySQL
+# =============================================================================
+
+# --- OS / Editor artifacts ---
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Environment & secrets ---
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+npm-debug.log
+.pnpm-store
+.bun-install
+
+# --- Build outputs ---
+dist/
+build/
+*.tsbuildinfo
+next/
+out/
+
+# --- Vite ---
+.vite/
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Database / Local data ---
+*.sql.dump
+*.db
+*.sqlite
+*.sqlite3
+mysql-data/
+docker-entrypoint-initdb.d/*.sql.backup
+
+# --- IDE / Project settings ---
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# --- Temporary / scratch ---
+.tmp/
+temp/
+*.tmp
+*.bak
+dev-server.log
+mysql.log
+
+# --- OS-specific Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =============================================================================
