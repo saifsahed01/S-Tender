@@ -1,4 +1,4 @@
-# S-Tender SaaS — CSE470 Project (Sprints 1–3)
+# S-Tender — CSE470 Project (Sprints 1–3)
 
 Automated Tender Management System built with **Node.js (Express)**, **React + Tailwind CSS**, and **MySQL 8.4 / MariaDB 13.1**.
 
